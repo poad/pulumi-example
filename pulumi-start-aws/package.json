@@ -10,14 +10,14 @@
     "lint-fix": "pnpm fmt && pnpm oxlint:fix"
   },
   "dependencies": {
-    "@pulumi/aws": "^7.55.0",
+    "@pulumi/aws": "^7.56.0",
     "@pulumi/awsx": "^3.15.0",
     "@pulumi/pulumi": "^3.279.0"
   },
   "devDependencies": {
     "@types/node": "^26.6.11",
-    "oxfmt": "^0.81.0",
-    "oxlint": "^1.96.0",
+    "oxfmt": "^0.82.0",
+    "oxlint": "^1.97.0",
     "typescript": "^7.0.2"
   }
 }
